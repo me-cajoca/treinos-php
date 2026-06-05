@@ -1,0 +1,28 @@
+.corpoNav{
+    background-color: black;
+    height: 80px;
+    padding:10px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+}
+
+.botaoCad{
+    background-color: rgb(51, 71, 136);
+    height: 40px;
+    width: 90px;
+    text-align: center;
+    color: beige;
+    
+}
+
+.botaoCad:hover{
+    background-color: #351a53;
+    color: beige;
+}
+
+.divNav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -19,10 +19,11 @@
         <h2>Menu de teste</h2>
         <div class="row">
 				<div class="col-4">
-					<a href="inserir.php" class="btn btn-primary">Incluir</a>
+					<a href="cadastro.php" class="btn btn-primary">Incluir</a>
 				</div>
 			</div>
         <?php
+
             include "conexao.php";
             $sql = "select * from infousers order by id";
             $query = $conexao->query($sql);

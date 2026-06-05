@@ -9,7 +9,7 @@
         $conexao = new mysqli($host, $user, $senha, $root);
         $conexao->set_charset("utf8");
     } catch(Exception $e){
-        throw new Exception("Problemac de conexão: <br>". $e->getMessage());
+        throw new Exception("Problema de conexão: <br>". $e->getMessage());
     }
 
 ?>
